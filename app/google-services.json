@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "573401228417",
+    "project_id": "edusyncmobile",
+    "storage_bucket": "edusyncmobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573401228417:android:e2b3329e679856d4ba1980",
+        "android_client_info": {
+          "package_name": "com.sena.adso.edusync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx6yRdNPhXFyJ1yLVCK4K-CPD0XWV5WZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

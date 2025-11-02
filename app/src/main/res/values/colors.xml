@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Colores base de Material Design (Generalmente ya existen) -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores personalizados para la Lógica de Tareas (Módulo 2) -->
+    <!-- Este color se usará para el estado PENDIENTE / ERROR -->
+    <color name="color_task_pending">#E53935</color> <!-- Rojo -->
+    <!-- Este color se usará para el estado SUBMITTED / SUCCESS -->
+    <color name="color_task_submitted">#4CAF50</color> <!-- Verde -->
+
+    <!-- Colores genéricos para el adaptador (sustituyen a los errores rojos temporales) -->
+    <color name="design_default_color_error">@color/color_task_pending</color>
+    <color name="material_dynamic_primary40">@color/color_task_submitted</color>
+
 </resources>
